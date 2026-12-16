@@ -77,7 +77,7 @@
         "footer_text": "© Devici Studios",
         "hide_default_footer": true,
         "hide_widgets": true,
-        "accent": "#9966CC",
+        "accent": "#000000",
         "text_color": "#FFFFFF",
         "glass_tint": "#FFFFFF",
         "glass_opacity": 12,
