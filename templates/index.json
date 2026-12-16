@@ -171,13 +171,13 @@
           "settings": {
             "collection": "brattydior",
             "status_text": "UNRELEASED",
-            "status_color": "#d4af37",
+            "status_color": "#FFFFFF",
             "cta_label": "Enter",
             "price_from": "",
-            "badge_text": "",
+            "badge_text": "UNRELEASED",
             "badge_bg": "#000000",
             "badge_text_color": "#ff4d4d",
-            "lock_collection": false
+            "lock_collection": true
           }
         },
         "collection_bi6Lmy": {
