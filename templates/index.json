@@ -169,8 +169,8 @@
         "collection_TjwXba": {
           "type": "collection",
           "settings": {
-            "collection": "",
-            "status_text": "SYSTEM_READY",
+            "collection": "brattydior",
+            "status_text": "UNRELEASED",
             "status_color": "#d4af37",
             "cta_label": "Enter",
             "price_from": "",
