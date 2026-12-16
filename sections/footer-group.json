@@ -22,6 +22,14 @@
             "link": ""
           }
         },
+        "magazine_BrA3rV": {
+          "type": "magazine",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6267.png",
+            "caption": "",
+            "link": "shopify://pages/brattydior"
+          }
+        },
         "magazine_XneB9c": {
           "type": "magazine",
           "settings": {
@@ -113,6 +121,7 @@
       },
       "block_order": [
         "magazine_EmA6gH",
+        "magazine_BrA3rV",
         "magazine_XneB9c",
         "magazine_XN7LcU",
         "magazine_Amcek7",
@@ -261,7 +270,7 @@
       "settings": {
         "footer_bg_color": "#ffffff",
         "footer_text_color": "#0a0a0a",
-        "accent_color": "#851E1E",
+        "accent_color": "#851e1e",
         "border_color": "#e6e6e6",
         "pill_bg_color": "#eeeeee",
         "pill_text_color": "#0a0a0a",
