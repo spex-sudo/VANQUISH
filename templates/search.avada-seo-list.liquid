@@ -1,0 +1,164 @@
+{%- layout none -%}
+
+{%- if template.suffix == 'avada-seo-preview' -%}
+{%- assign avada_preview = true -%}
+{%- assign lim = 1 -%}
+{%- else -%}
+{%- assign avada_preview = false -%}
+{%- assign lim = 1000 -%}
+{%- endif -%}
+
+{%- if search.terms == 'avada_seo_shop' -%}
+{
+"pageCount": 1,
+"items":
+[
+{
+  "address": {{ shop.address | json }},
+  "address.city": {{ shop.address.city | json }},
+  "address.country": {{ shop.address.country | json }},
+  "address.country_upper": {{ shop.address.country_upper | json }},
+  "address.province": {{ shop.address.province | json }},
+  "address.province_code": {{ shop.address.province_code | json }},
+  "address.street": {{ shop.address.street | json }},
+  "address.summary": {{ shop.address.summary | json }},
+  "address.zip": {{ shop.address.zip | json }},
+  "collections_count": {{ shop.collections_count | json }},
+  "currency": {{ shop.currency | json }},
+  "description": {{ shop.description | json }},
+  "domain": {{ shop.domain | json }},
+  "email": {{ shop.email | json }},
+  "enabled_currencies": {{ shop.enabled_currencies | json }},
+  "enabled_payment_types": {{ shop.enabled_payment_types | json }},
+  "metafields": {{ shop.metafields | json }},
+  "money_format": {{ shop.money_format | json }},
+  "money_with_currency_format": {{ shop.money_with_currency_format | json }},
+  "name": {{ shop.name | json }},
+  "password_message": {{ shop.password_message | json }},
+  "permanent_domain": {{ shop.permanent_domain | json }},
+  "phone": {{ shop.phone | json }},
+  "policies": {{ shop.policies | json }},
+  "privacy_policy": {{ shop.privacy_policy | json }},
+  "published_locales": {{ shop.published_locales | json }},
+  "refund_policy": {{ shop.refund_policy | json }},
+  "shipping_policy": {{ shop.shipping_policy | json }},
+  "terms_of_service": {{ shop.terms_of_service | json }},
+  "products_count": {{ shop.products_count | json }},
+  "secure_url": {{ shop.secure_url | json }},
+  "taxes_included": {{ shop.taxes_included | json }},
+  "types": {{ shop.types | json }},
+  "url": {{ shop.url | json }},
+  "vendors": {{ shop.vendors | json }}
+}
+]
+}
+{%- elsif search.terms == 'avada_seo_collection' -%}
+{%- paginate collections by 1000 -%}
+{%- assign page_count = paginate.pages -%}
+{%- endpaginate -%}
+{
+"pageCount": {{ page_count }},
+"items":
+[
+{%- paginate collections by 1000 -%}
+{% for collection in collections %}
+{
+{%- if avada_preview -%}
+  "all_products_count": {{ collection.all_products_count | json }},
+  "current_type": {{ collection.current_type | json }},
+  "current_vendor": {{ collection.current_vendor | json }},
+  "default_sort_by": {{ collection.default_sort_by | json }},
+  "description": {{ collection.description | json }},
+  "handle": {{ collection.handle | json }},
+  "id": {{ collection.id | json }},
+  "image": {{ collection.image | json }},
+  "next_product": {{ collection.next_product | json }},
+  "previous_product": {{ collection.previous_product | json }},
+  "products_count": {{ collection.products_count | json }},
+  "sort_by": {{ collection.sort_by | json }},
+{%- endif -%}
+  "title": {{ collection.title | strip_html | strip_newlines | strip | escape | json }},
+  "url": {{ collection.url | json }}
+}{%- if forloop.last == false -%},{% endif -%}
+{% endfor %}
+{%- endpaginate -%}
+]
+}
+{%- else -%}
+{%- paginate search.results by lim -%}
+{%- assign page_count = paginate.pages -%}
+{%- endpaginate -%}
+{
+"pageCount": {{ page_count }},
+"items":
+[
+{%- paginate search.results by lim -%}
+{% for item in search.results %}
+{
+{%- if avada_preview -%}
+{%- case item.object_type -%}
+{%- when 'product' -%}
+  "available": {{ item.available | json }},
+  "collections": {{ item.collections | json }},
+  "compare_at_price": {{ item.compare_at_price | json }},
+  "compare_at_price_max": {{ item.compare_at_price_max | json }},
+  "compare_at_price_min": {{ item.compare_at_price_min | json }},
+  "compare_at_price_varies": {{ item.compare_at_price_varies | json }},
+  "content": {{ item.content | strip_html | strip | json }},
+  "created_at": {{ item.created_at | json }},
+  "description": {{ item.description | json }},
+  "featured_image": {{ item.featured_image | json }},
+  "featured_media": {{ item.featured_media | json }},
+  "first_available_variant": {{ item.first_available_variant | json }},
+  "handle": {{ item.handle | json }},
+  "has_only_default_variant": {{ item.has_only_default_variant | json }},
+  "id": {{ item.id | json }},
+  "images": {{ item.images | json }},
+  "options": {{ item.options | json }},
+  "options_by_name": {{ item.options_by_name | json }},
+  "options_with_values": {{ item.options_with_values | json }},
+  "price": {{ item.price | json }},
+  "price_max": {{ item.price_max | json }},
+  "price_min": {{ item.price_min | json }},
+  "price_varies": {{ item.price_varies | json }},
+  "published_at": {{ item.published_at | json }},
+  "selected_variant": {{ item.selected_variant | json }},
+  "selected_or_first_available_variant": {{ item.selected_or_first_available_variant | json }},
+  "tags": {{ item.tags | json }},
+  "type": {{ item.type | json }},
+  "variants": {{ item.variants | json }},
+  "vendor": {{ item.vendor | json }},
+{%- when 'article' -%}
+  "author": {{ item.author | json }},
+  "comments": {{ item.comments | json }},
+  "comments_count": {{ item.comments_count | json }},
+  "comments_enabled": {{ item.comments_enabled? | json }},
+  "comment_post_url": {{ item.comment_post_url | json }},
+  "content": {{ item.content | strip_html | strip | json }},
+  "created_at": {{ item.created_at | json }},
+  "excerpt": {{ item.excerpt | json }},
+  "excerpt_or_content": {{ item.excerpt_or_content | strip_html | strip | json }},
+  "handle": {{ item.handle | json }},
+  "id": {{ item.id | json }},
+  "image": {{ item.image | json }},
+  "moderated": {{ item.moderated? | json }},
+  "published_at": {{ item.published_at | json }},
+  "tags": {{ item.tags | json }},
+  "updated_at": {{ item.updated_at | json }},
+  "user": {{ item.user | json }},
+{%- when 'page' -%}
+  "author": {{ item.author | json }},
+  "content": {{ item.content | strip_html | strip | json }},
+  "handle": {{ item.handle | json }},
+  "id": {{ item.id | json }},
+  "published_at": {{ item.published_at | json }},
+{%- endcase -%}
+{%- endif -%}
+  "title": {{ item.title | strip_html | strip_newlines | strip | escape | json }},
+  "url": {{ item.url | json }}
+}{%- if forloop.last == false -%},{% endif -%}
+{% endfor %}
+{%- endpaginate -%}
+]
+}
+{%- endif -%}
