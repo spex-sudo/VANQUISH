@@ -1,14 +1,97 @@
-{%- for group in robots.default_groups -%}
-{{ group.user_agent }}
-{% for rule in group.rules -%}
-{{ rule }}
-{% endfor -%}
-{%- if group.user_agent.value == '*' -%}
+User-agent: *
+Allow: /
+Allow: /products/account
+Allow: /products/orders
+Allow: /products/checkout
+Allow: /*/products/account
+Allow: /*/products/orders
+Allow: /*/products/checkout
+Allow: /collections/account
+Allow: /collections/orders
+Allow: /collections/checkout
+Allow: /*/collections/account
+Allow: /*/collections/orders
+Allow: /*/collections/checkout
+Allow: /pages/checkout
+Allow: /*/pages/checkout
+Allow: /blogs/*account
+Allow: /blogs/*orders
+Allow: /blogs/*checkout
+Allow: /*/blogs/*account
+Allow: /*/blogs/*orders
+Allow: /*/blogs/*checkout
+Disallow: /admin
+Disallow: /cart/
+Disallow: /*/cart/
+Disallow: /buy/
+Disallow: /checkout
+Disallow: /*/checkout
+Disallow: /checkouts/
+Disallow: /*/checkouts/
+Disallow: /orders
+Disallow: /*/orders
+Allow: /account/login
+Allow: /*/account/login
+Disallow: /account
+Disallow: /*/account
+Disallow: /82489245908
+Disallow: /cdn/wpm/*.js
+Disallow: /services
+Disallow: /sf_*
+Disallow: /.well-known/shopify/monorail
+Disallow: /cart.js
+Disallow: /*/cart.js
+Disallow: /recommendations/products
+Disallow: /*/recommendations/products
+Disallow: /collections/*sort_by*
+Disallow: /*/collections/*sort_by*
+Disallow: /collections/*+*
+Disallow: /collections/*%2B*
+Disallow: /collections/*%2b*
+Disallow: /*/collections/*+*
+Disallow: /*/collections/*%2B*
+Disallow: /*/collections/*%2b*
+Disallow: /collections/*filter*&*filter*
+Disallow: /*/collections/*filter*&*filter*
+Disallow: /blogs/*+*
+Disallow: /blogs/*%2B*
+Disallow: /blogs/*%2b*
+Disallow: /*/blogs/*+*
+Disallow: /*/blogs/*%2B*
+Disallow: /*/blogs/*%2b*
+Disallow: /*?*ls=*&ls=*
+Disallow: /*?*ls%3*ls%3*
+Disallow: /*?*oseid=*
+Disallow: /*?*preview_theme_id=*
+Disallow: /*?*preview_script_id=*
 Disallow: /*?utm_*
 Disallow: /*?fbclid=*
 Disallow: /*?gclid=*
-{% endif %}
-{% endfor -%}
+
+User-agent: adsbot-google
+Allow: /products/
+Allow: /*/products/
+Allow: /collections/
+Allow: /*/collections/
+Allow: /pages/
+Allow: /*/pages/
+Allow: /blogs/
+Allow: /*/blogs/
+Allow: /pages/checkout
+Allow: /*/pages/checkout
+Allow: /blogs/*checkout
+Allow: /*/blogs/*checkout
+Disallow: /checkout
+Disallow: /*/checkout
+Disallow: /checkouts/
+Disallow: /*/checkouts/
+Disallow: /orders
+Disallow: /*/orders
+Disallow: /services
+Disallow: /sf_*
+Disallow: /82489245908
+Disallow: /cdn/wpm/*.js
+
 User-agent: CCBot
 Disallow: /
 
@@ -144,8 +227,8 @@ Disallow: /
 User-agent: ChangeDetectionBot
 Disallow: /
 
-{% comment %} 2026-10-06: Bytespider was previously sitewide-disallowed; removed so it can read public catalog/content. CCBot and brand-protection bots stay disallowed below. {% endcomment %}
-{% comment %} 2026-10-17: these crawlers are named so they stay allowed, and they now get the same default Shopify disallows as * (a named group replaces *, so the old 'Allow: /'-only groups let them crawl cart, checkout, search and filter URLs). {% endcomment %}
+
+
 User-agent: GPTBot
 User-agent: ChatGPT-User
 User-agent: OAI-SearchBot
@@ -158,11 +241,71 @@ User-agent: Applebot
 User-agent: Applebot-Extended
 User-agent: PerplexityBot
 User-agent: Bytespider
-{%- for group in robots.default_groups -%}{%- if group.user_agent.value == '*' %}
-{% for rule in group.rules -%}
-{{ rule }}
-{% endfor -%}
-{%- endif -%}{%- endfor -%}
+Allow: /
+Allow: /products/account
+Allow: /products/orders
+Allow: /products/checkout
+Allow: /*/products/account
+Allow: /*/products/orders
+Allow: /*/products/checkout
+Allow: /collections/account
+Allow: /collections/orders
+Allow: /collections/checkout
+Allow: /*/collections/account
+Allow: /*/collections/orders
+Allow: /*/collections/checkout
+Allow: /pages/checkout
+Allow: /*/pages/checkout
+Allow: /blogs/*account
+Allow: /blogs/*orders
+Allow: /blogs/*checkout
+Allow: /*/blogs/*account
+Allow: /*/blogs/*orders
+Allow: /*/blogs/*checkout
+Disallow: /admin
+Disallow: /cart/
+Disallow: /*/cart/
+Disallow: /buy/
+Disallow: /checkout
+Disallow: /*/checkout
+Disallow: /checkouts/
+Disallow: /*/checkouts/
+Disallow: /orders
+Disallow: /*/orders
+Allow: /account/login
+Allow: /*/account/login
+Disallow: /account
+Disallow: /*/account
+Disallow: /82489245908
+Disallow: /cdn/wpm/*.js
+Disallow: /services
+Disallow: /sf_*
+Disallow: /.well-known/shopify/monorail
+Disallow: /cart.js
+Disallow: /*/cart.js
+Disallow: /recommendations/products
+Disallow: /*/recommendations/products
+Disallow: /collections/*sort_by*
+Disallow: /*/collections/*sort_by*
+Disallow: /collections/*+*
+Disallow: /collections/*%2B*
+Disallow: /collections/*%2b*
+Disallow: /*/collections/*+*
+Disallow: /*/collections/*%2B*
+Disallow: /*/collections/*%2b*
+Disallow: /collections/*filter*&*filter*
+Disallow: /*/collections/*filter*&*filter*
+Disallow: /blogs/*+*
+Disallow: /blogs/*%2B*
+Disallow: /blogs/*%2b*
+Disallow: /*/blogs/*+*
+Disallow: /*/blogs/*%2B*
+Disallow: /*/blogs/*%2b*
+Disallow: /*?*ls=*&ls=*
+Disallow: /*?*ls%3*ls%3*
+Disallow: /*?*oseid=*
+Disallow: /*?*preview_theme_id=*
+Disallow: /*?*preview_script_id=*
 Disallow: /*?utm_*
 Disallow: /*?fbclid=*
 Disallow: /*?gclid=*
