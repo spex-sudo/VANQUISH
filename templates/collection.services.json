@@ -1,0 +1,550 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "header": {
+      "type": "vanquishcollection-header",
+      "blocks": {
+        "header_image_Qw743y": {
+          "type": "header_image",
+          "settings": {
+            "collection": "lexe",
+            "handles": "",
+            "image": "shopify://shop_images/37FC0DE7D25C22B7DBD7B225DCEC1C76.jpg",
+            "focal": "auto",
+            "shade_override": false,
+            "shade_top": 15,
+            "shade_bottom": 75
+          }
+        }
+      },
+      "block_order": [
+        "header_image_Qw743y"
+      ],
+      "disabled": true,
+      "settings": {
+        "font": "syne_n8",
+        "hero_style": "editorial",
+        "hero_look": "photo",
+        "photo_clean_handles": "faux-leather-jackets,LEXE",
+        "photo_mesh_handles": "exodus",
+        "photo_product_fallback": true,
+        "photo_focal": "50% 35%",
+        "photo_layout_desktop": "right",
+        "photo_width_desktop": 48,
+        "photo_height": 440,
+        "photo_height_mobile": 316,
+        "photo_pad_top": 8,
+        "photo_pad_top_mobile": 8,
+        "photo_shade_top": 15,
+        "photo_shade_bottom": 75,
+        "photo_glass_opacity": 35,
+        "photo_resume": true,
+        "photo_resume_label": "Customers are viewing",
+        "photo_remember_sort": true,
+        "photo_members_chip": true,
+        "photo_members_label": "Members get first look",
+        "photo_members_url": "/pages/links?src=site",
+        "glass_backdrop": "products",
+        "glass_bd_blur": 48,
+        "glass_opacity": 55,
+        "glass_blur": 20,
+        "glass_radius": 28,
+        "glass_title_size": 52,
+        "glass_title_size_mobile": 30,
+        "glass_show_subline": true,
+        "glass_show_count": false,
+        "glass_cta": "none",
+        "glass_cta_label": "Filter",
+        "glass_pad_top": 108,
+        "glass_pad_top_mobile": 100,
+        "glass_max_w": 1300,
+        "ed_height": 680,
+        "pad_top": 150,
+        "pad_top_mobile": 140,
+        "compact_mode": true,
+        "compact_hide_carousel": true,
+        "compact_pad_top": 96,
+        "compact_pad_left": 180,
+        "compact_pad_top_mobile": 142,
+        "compact_headline_size": 30,
+        "compact_headline_size_mobile": 20,
+        "headline_font": "syne_n8",
+        "ed_headline_size": 84,
+        "headline_source": "title",
+        "headline_line2": "",
+        "stack_words": false,
+        "accent_mode": "last",
+        "accent_text": "",
+        "col_number": "",
+        "subline": "",
+        "btn1_link": "",
+        "btn2_label": "Explore collection",
+        "btn2_link": "",
+        "button_radius": 9,
+        "meta_left": "Collection",
+        "meta_center": "LEXE by Devici Studios",
+        "side_copy": "Jackets, eyewear, footwear and more.\nNew drops land here first.",
+        "count_label": "pieces",
+        "count_label_one": "piece",
+        "view_all_label": "View all",
+        "accent_color": "#d8d0ff",
+        "accent_color_2": "#d7cfff",
+        "accent_text_color": "#0a0a0a",
+        "backdrop_source": "collection",
+        "backdrop_product": "",
+        "backdrop_product_handles": "LEXE",
+        "duotone_strength": 55,
+        "shade_strength": 90,
+        "wordmark_text": "LEXE",
+        "wordmark_opacity": 0,
+        "show_meta": true,
+        "show_eyebrow": true,
+        "show_headline": true,
+        "show_number": false,
+        "show_subline": false,
+        "show_btn1": true,
+        "show_btn2": true,
+        "show_side_copy": true,
+        "show_count": false,
+        "show_arrow": true,
+        "show_wordmark": true,
+        "show_grid": true,
+        "diamond_style": "fill",
+        "diamond_count": 9,
+        "diamond_size": 170,
+        "diamond_size_mobile": 105,
+        "diamond_gap": 14,
+        "diamond_radius": 6,
+        "grid_height_mobile": 280,
+        "diamond_repeat": true,
+        "diamond_feature": true,
+        "panel_source": "mixed",
+        "panel_collection": "lexe",
+        "auto_limit": 16,
+        "hero_height": 180,
+        "hero_bg": "#0a0a0a",
+        "hero_layout": "grid",
+        "split_pct": 50,
+        "promo_bg": "#0a0a0a",
+        "promo_bg_image": "shopify://shop_images/IMG_0729.png",
+        "promo_fg": "#ffffff",
+        "promo_eyebrow": "New collection",
+        "promo_headline": "Up To 50% Off",
+        "headline_size": 68,
+        "promo_sub": "Selected Styles",
+        "btn_bg": "#d4b6ff",
+        "btn_fg": "#000000",
+        "hero_cta_label": "Shop now",
+        "card_bg": "#f5f5f5",
+        "card_radius": 8,
+        "cards_visible": 5,
+        "cards_visible_mobile": 3,
+        "card_ratio": 125,
+        "autoplay_delay": 4,
+        "show_dots": true,
+        "dot_color": "#d4b6ff",
+        "show_card_label": false
+      }
+    },
+    "store_hero": {
+      "type": "lexe-store-hero",
+      "settings": {
+        "nav_menu": "customer-account-main-menu",
+        "nav_1": "Explore",
+        "nav_4": "All collections",
+        "wordmark": "",
+        "wordmark_size": 12,
+        "wordmark_spacing": 18,
+        "wordmark_color": "#bebfff",
+        "show_count": false,
+        "count_label": "pieces",
+        "headline": "",
+        "headline_vw": 26,
+        "headline_spacing": 10,
+        "headline_case": "upper",
+        "hero_product": "",
+        "auto_image": true,
+        "focal": "auto",
+        "focal_mobile": "auto",
+        "overlay_color": "#000000",
+        "overlay_start": 45,
+        "overlay_end": 85,
+        "overlay_dir": "to bottom",
+        "stage_h": 320,
+        "stage_h_mobile": 220,
+        "eyebrow_1": "About us",
+        "eyebrow_2": "What we do",
+        "statement": "",
+        "statement_from_description": true,
+        "statement_size": 17,
+        "btn_label": "Learn more",
+        "btn_link": "",
+        "arrow_link": "",
+        "arrow_aria": "See the pieces",
+        "show_last_viewed": true,
+        "lv_label": "Someone's viewing",
+        "show_band": true,
+        "tab_new_label": "New arrivals",
+        "show_best": true,
+        "tab_best_label": "Bestsellers",
+        "card_count": 8,
+        "cards_desktop": 4,
+        "badge_prefix": "badge:",
+        "card_btn": "Learn more",
+        "from_label": "From",
+        "prev_aria": "Previous",
+        "next_aria": "Next",
+        "display_font": "syne_n8",
+        "display_weight": "700",
+        "text_font": "space_grotesk_n4",
+        "hero_bg": "#ffffff",
+        "hero_fg": "#ffffff",
+        "accent": "#8b9dda",
+        "btn_bg": "#0a0a0a",
+        "btn_fg": "#ffffff",
+        "band_bg": "#000000",
+        "band_fg": "#ffffff",
+        "card_radius": 28,
+        "max_w": 1440,
+        "pad_top": 124,
+        "pad_top_mobile": 120
+      }
+    },
+    "lexe_strip": {
+      "type": "lexe-collection-strip",
+      "blocks": {
+        "col_lexe": {
+          "type": "collection",
+          "settings": {
+            "collection": "lexe",
+            "product": "womens-embroidered-flame-patchwork-biker-jacket-leather-coat-with-lining",
+            "solid": false,
+            "title": "",
+            "link": "",
+            "icon": "jacket"
+          }
+        },
+        "col_lexespecs": {
+          "type": "collection",
+          "settings": {
+            "collection": "lexespecs",
+            "product": "",
+            "solid": false,
+            "title": "",
+            "link": "",
+            "icon": "glasses"
+          }
+        },
+        "col_exodus": {
+          "type": "collection",
+          "settings": {
+            "collection": "exodus",
+            "product": "",
+            "solid": true,
+            "title": "",
+            "link": "",
+            "icon": "bolt"
+          }
+        },
+        "col_women": {
+          "type": "collection",
+          "settings": {
+            "collection": "women",
+            "product": "black-strap-blue-diamond-inlaid-mid-size-dress",
+            "solid": false,
+            "title": "",
+            "link": "",
+            "icon": "woman"
+          }
+        },
+        "col_men": {
+          "type": "collection",
+          "settings": {
+            "collection": "men",
+            "product": "black-double-breasted-blazer-mens-simple-and-versatile-oversized-suit-jacket",
+            "solid": false,
+            "title": "",
+            "link": "",
+            "icon": "man"
+          }
+        },
+        "col_shoes": {
+          "type": "collection",
+          "settings": {
+            "collection": "shoes",
+            "product": "multi-buckle-platform-knee-high-boots",
+            "solid": false,
+            "title": "",
+            "link": "",
+            "icon": "shoe"
+          }
+        }
+      },
+      "block_order": [
+        "col_lexe",
+        "col_lexespecs",
+        "col_exodus",
+        "col_women",
+        "col_men",
+        "col_shoes"
+      ],
+      "disabled": true,
+      "settings": {
+        "eyebrow": "",
+        "heading": "Shop by category",
+        "heading_align": "center",
+        "title_font": "sofia_sans_extra_condensed_n7",
+        "cta_label": "Shop now",
+        "columns_desktop": 6,
+        "mobile_layout": "swipe",
+        "ratio": 100,
+        "gap": 12,
+        "radius": 4,
+        "max_width": 1440,
+        "pad_top": 4,
+        "pad_bottom": 16,
+        "bg": "#000000",
+        "fg": "#0a0a0a",
+        "card_bg": "#0a0a0a",
+        "accent_color": "#d8d0ff",
+        "overlay": 85,
+        "mono": true
+      }
+    },
+    "grid": {
+      "type": "luxury-collection",
+      "blocks": {
+        "swatches_icre89": {
+          "type": "swatches",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "rail_lexe": {
+          "type": "rail_collection",
+          "settings": {
+            "collection": "lexe",
+            "product": "fandy-lokar-hooded-faux-leather-parkas-women-fashion-pu-leather-coats-women-elegant-zipper-cotton-jackets-female-ladies-it",
+            "use_collection_image": false,
+            "title": "LEXE"
+          }
+        },
+        "rail_collection_pFLAQX": {
+          "type": "rail_collection",
+          "settings": {
+            "collection": "maze",
+            "product": "original-graffiti-ornaments-phone-case-cute-pink-transparentsoft-silicone-phone-case-for-iphone-15-14-13-12-pro-max-cover",
+            "use_collection_image": false,
+            "title": ""
+          }
+        },
+        "rail_lexespecs": {
+          "type": "rail_collection",
+          "settings": {
+            "collection": "lexespecs",
+            "product": "asymmetrical-edgy-handmade-resin-sunglasses-unique-mutant-personality-venom-halloween-fashion-statement-sun-glasses",
+            "use_collection_image": false,
+            "title": ""
+          }
+        },
+        "rail_women": {
+          "type": "rail_collection",
+          "settings": {
+            "collection": "women",
+            "product": "slim-fit-exposed-navel-pu-leather-camisole-vest-for-women",
+            "use_collection_image": false,
+            "title": "Women"
+          }
+        },
+        "rail_men": {
+          "type": "rail_collection",
+          "settings": {
+            "collection": "men",
+            "product": "pu-leather-black-leather-jacket-for-men-and-women",
+            "use_collection_image": false,
+            "title": "Men"
+          }
+        },
+        "editorial_1": {
+          "type": "editorial",
+          "settings": {
+            "only_collection": "lexe",
+            "product": "black-double-breasted-blazer-mens-simple-and-versatile-oversized-suit-jacket",
+            "focal": "top",
+            "eyebrow": "LEXE · Outerwear",
+            "headline": "The double-breasted line.",
+            "sub": "An oversized black double-breasted blazer that goes over anything.",
+            "cta_label": "See the look",
+            "cta_link": ""
+          }
+        },
+        "editorial_2": {
+          "type": "editorial",
+          "settings": {
+            "only_collection": "lexe",
+            "product": "black-fitted-pleated-bodycon-dress",
+            "focal": "top",
+            "eyebrow": "LEXE · Dresses",
+            "headline": "All black. All shape.",
+            "sub": "A fitted black dress with pleats.",
+            "cta_label": "Explore the drop",
+            "cta_link": ""
+          }
+        },
+        "editorial_3": {
+          "type": "editorial",
+          "settings": {
+            "only_collection": "lexespecs",
+            "product": "new-fashion-one-piece-large-frame-sunglasses-men-and-women-wide-frame-sunglasses",
+            "focal": "center",
+            "eyebrow": "Specs",
+            "headline": "Shade, at full width.",
+            "sub": "One sweep of lens, edge to edge.",
+            "cta_label": "See the frames",
+            "cta_link": ""
+          }
+        },
+        "editorial_4": {
+          "type": "editorial",
+          "settings": {
+            "only_collection": "lexespecs",
+            "product": "new-y2k-spice-girl-sunglasses-letter-integrated-sunvisor-sunglasses-womens-advanced-slimming-glasses",
+            "focal": "center",
+            "eyebrow": "Specs · Y2K",
+            "headline": "Say it with a visor.",
+            "sub": "A Y2K visor frame with letter detailing.",
+            "cta_label": "See the frames",
+            "cta_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "swatches_icre89",
+        "title",
+        "rating",
+        "price",
+        "rail_lexe",
+        "rail_collection_pFLAQX",
+        "rail_lexespecs",
+        "rail_women",
+        "rail_men",
+        "editorial_1",
+        "editorial_2",
+        "editorial_3",
+        "editorial_4"
+      ],
+      "settings": {
+        "page_limit": 20,
+        "pc_cols": 5,
+        "mb_cols": 2,
+        "max_w": 1300,
+        "gap": 16,
+        "p_v": 10,
+        "rd": 4,
+        "ratio": "1/1",
+        "ac": "#111111",
+        "sale_color": "#c8102e",
+        "show_quick_add": true,
+        "show_wishlist": true,
+        "show_savings": true,
+        "low_stock_threshold": 10,
+        "new_hours": 108,
+        "max_card_images": 4,
+        "max_swatches": 4,
+        "show_rail": true,
+        "rail_label": "Shop by category",
+        "rail_auto_types": true,
+        "rail_type_limit": 8,
+        "rail_tile_h": 56,
+        "rail_tile_h_mobile": 48,
+        "rail_radius": 4,
+        "rail_gap": 12,
+        "rail_style": "story",
+        "glass_opacity": 55,
+        "glass_blur": 20,
+        "glass_tint": true,
+        "tray_radius": 28,
+        "clay_depth": "subtle",
+        "story_size": 76,
+        "story_size_mobile": 64,
+        "story_spacing": 14,
+        "story_ring_width": 2,
+        "story_gap_width": 2,
+        "story_ring_c1": "#b8b8b8",
+        "story_ring_c2": "#c4c4c4",
+        "story_ring_c3": "#9c9c9c",
+        "story_ring_angle": 210,
+        "story_gap_color": "#ffffff",
+        "story_label_color": "#86868b",
+        "story_label_active_color": "#0a0a0a",
+        "story_active_style": "solid",
+        "story_active_color": "#000000",
+        "story_seen": true,
+        "story_seen_color": "#d2d2d7",
+        "story_new_badge": false,
+        "story_new_days": 7,
+        "story_new_label": "New",
+        "story_intro": false,
+        "show_chips": true,
+        "chip_filters": "availability, product type, color, colour, size, price",
+        "chip_values_per_filter": 6,
+        "chip_price_ranges": "0-25, 25-50, 50-",
+        "chip_sorts": "created-descending:New in",
+        "chip_instock_label": "In stock",
+        "chip_show_all": true,
+        "chip_all_label": "All filters",
+        "chip_clear_label": "Clear",
+        "show_editorial": true,
+        "ed_row_desktop": 2,
+        "ed_row_mobile": 4,
+        "ed_every_rows_desktop": 4,
+        "ed_every_rows_mobile": 8,
+        "ed_ratio_mobile": "4/5",
+        "lx_accent": "#141414",
+        "lx_accent_2": "#ebebeb",
+        "fc_video_enable": true,
+        "fc_video_url": "",
+        "fc_use_product_video": false,
+        "hide_floaters": true,
+        "sink_tagged": true,
+        "sort_low_label": "Sort: low to high",
+        "ed_mark_color": "#e3c7ff"
+      }
+    },
+    "lexe_intro": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% if collection.description != blank %}<div class=\"lexe-coll-intro\" style=\"max-width:760px;margin:0 auto;padding:28px 20px 40px;font-size:15px;line-height:1.65;\">{{ collection.description }}</div><style>.lexe-coll-intro a{text-decoration:underline;text-underline-offset:2px;color:inherit}.lexe-coll-intro p{margin:0 0 12px}</style>{% endif %}",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "header",
+    "store_hero",
+    "lexe_strip",
+    "grid",
+    "lexe_intro"
+  ]
+}
