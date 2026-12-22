@@ -89,6 +89,108 @@
         "hide_floaters": true
       }
     },
+    "luxury_collectiongrid_zYmQda": {
+      "type": "luxury-collectiongrid",
+      "blocks": {
+        "collection_TqUMdN": {
+          "type": "collection",
+          "settings": {
+            "collection": "exodus",
+            "status_text": "SYSTEM_READY",
+            "status_color": "#d4af37",
+            "cta_label": "Enter",
+            "price_from": "",
+            "badge_text": "",
+            "badge_bg": "#000000",
+            "badge_text_color": "#ff4d4d",
+            "lock_collection": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_TqUMdN"
+      ],
+      "name": "Sovereign Orbit Apex",
+      "settings": {
+        "eyebrow": "",
+        "heading": "You decide",
+        "tagline": "pick a service and browse",
+        "header_gap": 0,
+        "bg_color": "#FFFFFF",
+        "accent_color": "#FFFFFF",
+        "aspect_ratio": "4/5",
+        "padding_v": 50,
+        "bottom_fade": true,
+        "fade_to_color": "#FFFFFF",
+        "fade_height": 260,
+        "title_font": "syne_n8",
+        "title_size": 36,
+        "enable_blur": true,
+        "show_ring": false,
+        "show_hud": false,
+        "show_scanlines": false,
+        "show_noise": true,
+        "show_counter": true,
+        "show_meta": true,
+        "show_dots": true,
+        "enable_nudge": true,
+        "card_radius": 16,
+        "card_width_desktop": 67,
+        "card_width_mobile": 80,
+        "card_gap": 40,
+        "inactive_scale": "0.9",
+        "enable_autoscroll": true,
+        "autoscroll_interval": 6,
+        "price_prefix": "From",
+        "unit_singular": "piece",
+        "unit_plural": "pieces",
+        "sr_showing_label": "Showing",
+        "sr_of_label": "of",
+        "enable_schema": true
+      }
+    },
+    "vanquish_field_WF8zGq": {
+      "type": "vanquish-field",
+      "name": "Vanquish Field",
+      "settings": {
+        "heading": "WEB DESIGN",
+        "heading_font": "syne_n8",
+        "body_font": "assistant_n4",
+        "heading_size": 30,
+        "note_size": 11,
+        "product_title_size": 14,
+        "price_size": 12,
+        "button_size": 10,
+        "image_size": 90,
+        "note": "DEVICI",
+        "quick_label": "Quick Add",
+        "sold_out": "Sold out",
+        "price_label": "Price",
+        "show_price": false,
+        "show_type": true,
+        "show_arrows": true,
+        "prev_label": "Previous",
+        "next_label": "Next",
+        "collection": "",
+        "limit": 4,
+        "background": "#000000",
+        "heading_color": "#FFFFFF",
+        "note_color": "#b0b0b0",
+        "text_color": "#FFFFFF",
+        "feature_color": "#000000",
+        "card_color": "#f3f1ec",
+        "button_color": "#ffffff",
+        "button_text_color": "#666666",
+        "halo_color": "#E7F2F4",
+        "show_halo": true,
+        "float_mode": "paper",
+        "side_padding": 0,
+        "card_radius": 0,
+        "image_radius": 16,
+        "scroll_transition": true,
+        "scroll_distance": 70
+      }
+    },
     "section_E6Wjit": {
       "type": "section",
       "blocks": {
@@ -152,32 +254,6 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_wmx6iP": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h2>WEB DESIGN</h2>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h6",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
             "button_rQzxXf": {
               "type": "button",
               "settings": {
@@ -194,7 +270,6 @@
             }
           },
           "block_order": [
-            "text_wmx6iP",
             "button_rQzxXf"
           ]
         }
@@ -232,20 +307,20 @@
         "padding-block-end": 0
       }
     },
-    "vanquish_field_jQkjVr": {
+    "vanquish_field_EwwnJc": {
       "type": "vanquish-field",
       "name": "Vanquish Field",
       "settings": {
-        "heading": "Featured",
+        "heading": "SEO & Search Visibility",
         "heading_font": "syne_n8",
         "body_font": "assistant_n4",
-        "heading_size": 48,
-        "note_size": 12,
-        "product_title_size": 21,
+        "heading_size": 30,
+        "note_size": 11,
+        "product_title_size": 14,
         "price_size": 12,
-        "button_size": 12,
-        "image_size": 160,
-        "note": "Sign up to get exclusive access to deals on drinks this holiday season.",
+        "button_size": 10,
+        "image_size": 90,
+        "note": "DEVICI",
         "quick_label": "Quick Add",
         "sold_out": "Sold out",
         "price_label": "Price",
@@ -254,7 +329,7 @@
         "show_arrows": true,
         "prev_label": "Previous",
         "next_label": "Next",
-        "collection": "exodus",
+        "collection": "",
         "limit": 4,
         "background": "#000000",
         "heading_color": "#FFFFFF",
@@ -267,9 +342,9 @@
         "halo_color": "#E7F2F4",
         "show_halo": true,
         "float_mode": "paper",
-        "side_padding": 20,
-        "card_radius": 28,
-        "image_radius": 24,
+        "side_padding": 0,
+        "card_radius": 0,
+        "image_radius": 16,
         "scroll_transition": true,
         "scroll_distance": 70
       }
@@ -337,32 +412,6 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_wqRfJH": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h2>Our signature product</h2>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h6",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
             "button_DpdEGe": {
               "type": "button",
               "settings": {
@@ -379,7 +428,6 @@
             }
           },
           "block_order": [
-            "text_wqRfJH",
             "button_DpdEGe"
           ]
         }
@@ -415,66 +463,6 @@
         "gradient_direction": "to top",
         "padding-block-start": 0,
         "padding-block-end": 0
-      }
-    },
-    "luxury_collectiongrid_zYmQda": {
-      "type": "luxury-collectiongrid",
-      "blocks": {
-        "collection_TqUMdN": {
-          "type": "collection",
-          "settings": {
-            "collection": "exodus",
-            "status_text": "SYSTEM_READY",
-            "status_color": "#d4af37",
-            "cta_label": "Enter",
-            "price_from": "",
-            "badge_text": "",
-            "badge_bg": "#000000",
-            "badge_text_color": "#ff4d4d",
-            "lock_collection": false
-          }
-        }
-      },
-      "block_order": [
-        "collection_TqUMdN"
-      ],
-      "name": "Sovereign Orbit Apex",
-      "settings": {
-        "eyebrow": "",
-        "heading": "You decide",
-        "tagline": "pick a service and browse",
-        "header_gap": 56,
-        "bg_color": "#000000",
-        "accent_color": "#9dd39c",
-        "aspect_ratio": "4/5",
-        "padding_v": 80,
-        "bottom_fade": true,
-        "fade_to_color": "#000000",
-        "fade_height": 140,
-        "title_font": "syne_n8",
-        "title_size": 36,
-        "enable_blur": true,
-        "show_ring": false,
-        "show_hud": false,
-        "show_scanlines": false,
-        "show_noise": true,
-        "show_counter": true,
-        "show_meta": true,
-        "show_dots": true,
-        "enable_nudge": true,
-        "card_radius": 16,
-        "card_width_desktop": 67,
-        "card_width_mobile": 80,
-        "card_gap": 40,
-        "inactive_scale": "0.9",
-        "enable_autoscroll": true,
-        "autoscroll_interval": 6,
-        "price_prefix": "From",
-        "unit_singular": "piece",
-        "unit_plural": "pieces",
-        "sr_showing_label": "Showing",
-        "sr_of_label": "of",
-        "enable_schema": true
       }
     },
     "luxury_scrollbar_mJipWe": {
@@ -700,10 +688,11 @@
   "order": [
     "main",
     "lexe_bento_hero_d3qaje",
-    "section_E6Wjit",
-    "vanquish_field_jQkjVr",
-    "section_4pYGxd",
     "luxury_collectiongrid_zYmQda",
+    "vanquish_field_WF8zGq",
+    "section_E6Wjit",
+    "vanquish_field_EwwnJc",
+    "section_4pYGxd",
     "luxury_scrollbar_mJipWe",
     "section_pEF8jp"
   ]
