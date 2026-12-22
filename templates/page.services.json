@@ -187,8 +187,8 @@
         "side_padding": 0,
         "card_radius": 0,
         "image_radius": 16,
-        "scroll_transition": true,
-        "scroll_distance": 70
+        "scroll_transition": false,
+        "scroll_distance": 30
       }
     },
     "section_E6Wjit": {
@@ -347,7 +347,7 @@
         "side_padding": 0,
         "card_radius": 0,
         "image_radius": 16,
-        "scroll_transition": true,
+        "scroll_transition": false,
         "scroll_distance": 70
       }
     },
@@ -505,7 +505,7 @@
         "side_padding": 0,
         "card_radius": 0,
         "image_radius": 16,
-        "scroll_transition": true,
+        "scroll_transition": false,
         "scroll_distance": 70
       }
     },
