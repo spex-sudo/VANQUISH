@@ -120,7 +120,7 @@
         "accent_color": "#FFFFFF",
         "aspect_ratio": "4/5",
         "padding_v": 50,
-        "bottom_fade": false,
+        "bottom_fade": true,
         "fade_to_color": "#000000",
         "fade_height": 260,
         "title_font": "syne_n8",
