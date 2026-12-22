@@ -838,7 +838,7 @@
         "border_opacity": 100,
         "border_radius": 0,
         "toggle_overlay": true,
-        "overlay_color": "#FFFFFF94",
+        "overlay_color": "#FFFFFFD1",
         "overlay_style": "gradient",
         "gradient_direction": "to top",
         "padding-block-start": 32,
