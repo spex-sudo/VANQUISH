@@ -119,7 +119,7 @@
         "bg_color": "#FFFFFF",
         "accent_color": "#FFFFFF",
         "aspect_ratio": "4/5",
-        "padding_v": 50,
+        "padding_v": 10,
         "bottom_fade": true,
         "fade_to_color": "#000000",
         "fade_height": 260,
