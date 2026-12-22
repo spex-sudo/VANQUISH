@@ -153,7 +153,7 @@
       "type": "vanquish-field",
       "name": "Vanquish Field",
       "settings": {
-        "heading": "WEB DESIGN",
+        "heading": "WEB DESIGN & SEO",
         "heading_font": "syne_n8",
         "body_font": "assistant_n4",
         "heading_size": 30,
@@ -311,7 +311,7 @@
       "type": "vanquish-field",
       "name": "Vanquish Field",
       "settings": {
-        "heading": "SEO & Search Visibility",
+        "heading": "TECH PACKS",
         "heading_font": "syne_n8",
         "body_font": "assistant_n4",
         "heading_size": 30,
@@ -513,6 +513,7 @@
         "image_AaYWBE": {
           "type": "image",
           "settings": {
+            "image": "shopify://shop_images/pexels-abubakar-mamman-2148132108-39877039.jpg",
             "link": "",
             "image_ratio": "square",
             "width": "fill",
